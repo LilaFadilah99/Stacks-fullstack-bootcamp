@@ -1,0 +1,18 @@
+---
+id: 0
+name: Testnet deployment
+network: testnet
+stacks-node: "https://stacks-node-api.testnet.stacks.co"
+bitcoin-node: "http://blockstack:blockstacksystem@bitcoind.testnet.stacks.co:18332"
+plan:
+  batches:
+    - id: 0
+      transactions:
+        - contract-publish:
+            contract-name: student-reward-token-1
+            expected-sender: ST1GVY6A6C8S08Z1REK0BJCP29AFNG476CT6VBK60
+            cost: 16130
+            path: contracts/student-reward-token.clar
+            anchor-block-only: true
+            clarity-version: 2
+      epoch: "2.4"

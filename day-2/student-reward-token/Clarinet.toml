@@ -1,0 +1,15 @@
+[project]
+name = "student-reward-token"
+description = "Student Reward Token on Stacks Blockchain"
+authors = ["Your Name <your.email@example.com>"]
+telemetry = true
+cache_dir = "./.clarinet"
+
+[contracts.student-reward-token-1]
+path = "contracts/student-reward-token.clar"
+clarity_version = 2
+epoch = 2.4
+
+[repl]
+costs_version = 2
+parser_version = 2
